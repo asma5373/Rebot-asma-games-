@@ -14,4 +14,6 @@ async def on_ready():
 async def اسرع(ctx):
     await ctx.send("🚀 يلا! مين الأسرع؟")
 
-bot.run("YOUR_BOT_TOKEN")
+import os
+
+bot.run(os.environ["DISCORD_TOKEN"])
